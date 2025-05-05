@@ -17,4 +17,4 @@ ArmorstandApi armorstandApi = Bukkit.getServicesManager().getRegistration(Armors
 
 ### `PlayerMoveArmorStandEvent`: Triggers when a user moves an armor stand
 
-
+### `ArmorStandRenameEvent`: Triggers when a user renames an armor stand
