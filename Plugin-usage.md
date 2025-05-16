@@ -2,7 +2,7 @@
 
 just download the latest version from the [release page ](https://github.com/Parsa3323/AdvancedArmorStands/releases)
 
-and install in in your pl folder
+and install it in your plugins folder
 
 # Commands
 
