@@ -14,7 +14,7 @@ the type should be `Default` or `Custom` if set to custom you have to give the p
 
 # How to add a type
 
-to add a type you can open the `types.yml` config file and copy the default config, if you don't have it here you are: 
+to add a type open the `types.yml` config file and copy the default config, if you don't have it, here you are: 
 
 ```yaml
 default: # <====== Name of the type
