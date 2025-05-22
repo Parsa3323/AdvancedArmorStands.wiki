@@ -1,4 +1,6 @@
-Welcome to the AdvancedArmorStands wiki!
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://docs.advancedarmorstands.ir/
+
 
 ![FirstImg](https://biaupload.com/do.php?imgf=org-3b039f0f3c191.png)
 
